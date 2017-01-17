@@ -3,7 +3,6 @@
 ## Usage
 
 ./Color_Revolution_3d [Map]
-_(see map section for more information)_
 
 ## Maps
 
