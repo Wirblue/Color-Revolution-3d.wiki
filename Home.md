@@ -28,5 +28,22 @@ Higher is the number, lower is the luminosity.
 
 ## Color (/texture/color)
 
-Each line match with one of the 9 colors with this format :
-[red][green][blue]
+Each line match with one of the 9 colors use the RGB code :
+[red - 000][green - 000][blue - 000]
+
+## Macro
+
+If u want more option you can modifie the macro of the file "/include/w3d.h".
+_(a config file will be add soon)_
+
+* WIDTH -> width of the window
+* HEIGHT -> height of the window
+* PRECISION -> precision of the raycast
+* SPEED -> move speed
+* ROTATE -> angle for the rotation
+* CROSS_HAIR -> size of the cross_hair
+* OMBRAGE -> color a the corner wall
+* R_DIST -> render distance
+* TAILLE_MUR -> size of the walls
+* MINIM_X && MINIM_Y -> coordinate of the minimap
+* MINIM_SIZE -> size of the minimap
