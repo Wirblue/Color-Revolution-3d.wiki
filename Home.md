@@ -16,11 +16,11 @@ The map must be a square with carac "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, p"
 
 
 Map example :                                                                                
-111111
-1p1004
-3030p5
-100006
-111111
+* 111111
+* 1p1004
+* 3030p5
+* 100006
+* 111111
 
 ## Texture (/texture/wall$)
 
