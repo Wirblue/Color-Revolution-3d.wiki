@@ -9,13 +9,10 @@ _(see map section for more information)_
 
 The map must be a square with carac "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, p"
 
-0 -> Empty place
-
-1, 2, 3, 4, 5, 6, 7, 9 -> different type of wall (use the texture)
-
-8 -> a bloc u can move (with pose touch)
-
-p -> player start pos (the number of 'p' define the number of players)
+* 0 -> Empty place
+* 1, 2, 3, 4, 5, 6, 7, 9 -> different type of wall (use the texture)
+* 8 -> a bloc u can move (with pose touch)
+* p -> player start pos (the number of 'p' define the number of players)
 
 
 Map example :                                                                                
