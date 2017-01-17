@@ -34,7 +34,7 @@ Each line match with one of the 9 colors use the RGB code :
 ## Macro
 
 If u want more option you can modifie the macro of the file "/include/w3d.h".
-_(a config file will be add soon)_
+_(a config file will be add soon, I do not advise you to change the uncited MACRO)_
 
 * WIDTH -> width of the window
 * HEIGHT -> height of the window
