@@ -3,6 +3,7 @@
 ## Usage
 
 ./Color_Revolution_3d [Map]
+The projet use the csfml library.
 
 ## Maps
 
